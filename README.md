@@ -5,6 +5,18 @@
 # Saylani Dastar Khan — AI Restaurant Agent
 
 A bilingual (**English · Roman Urdu · Urdu script**) AI restaurant receptionist and order-management workflow built on **n8n**, **Groq**, **WhatsApp Business Cloud API** and **Google Sheets**.
+## Demo Video
+
+<p align="center">
+  <a href="saylani-restaurant-demo.mp4">
+    <img src="1.png" width="85%" alt="Watch the Saylani Dastar Khan restaurant agent demo" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="saylani-restaurant-demo.mp4"><b>&#9654; Watch the full demo video</b></a>
+  &nbsp;&middot;&nbsp; 2 min 42 sec &nbsp;&middot;&nbsp; Bilingual WhatsApp ordering and Google Sheets logging
+</p>
 
 ## What it does
 
